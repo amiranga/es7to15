@@ -1,0 +1,17 @@
+{
+  "name": "modern-js-features",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node modern-js-features.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "@js-temporal/polyfill": "^0.5.1"
+  }
+}
